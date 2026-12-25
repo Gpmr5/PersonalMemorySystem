@@ -1,0 +1,24 @@
+{
+  "memories": [
+    {"key": "focus", "kind": "profile", "title": "Төвлөрч ажиллах цаг", "content": "Даваа, лхагва гарагийн 09:00–11:00 цагийг уулзалтгүй байлгаж, код бичихэд зориулна."},
+    {"key": "climb", "kind": "interest", "title": "Хаданд авиралт", "content": "Амралтын өдрөөр зааланд хаданд авирах техник сурч байгаа."},
+    {"key": "exam", "kind": "goal", "title": "Англи хэлний шалгалт", "content": "Зургадугаар сар гэхэд IELTS-ийн 7.0 оноо авах, орой бүр 30 минут бэлдэх."},
+    {"key": "design", "kind": "conversation", "title": "Design review decision", "content": "The team postponed the mobile onboarding redesign until after the April release."},
+    {"key": "coffee", "kind": "profile", "title": "Coffee preference", "content": "I prefer decaffeinated coffee after lunch."},
+    {"key": "bike", "kind": "interest", "title": "Cycling", "content": "I want to explore riverside bike routes on Sunday mornings."},
+    {"key": "storage", "kind": "conversation", "title": "Санах ойн хадгалалт", "content": "JARVIS төслийн уулзалтаар хувийн санах ойн өгөгдлийг PostgreSQL-д хадгалахаар тогтсон."}
+  ],
+  "queries": [
+    {"query": "IELTS", "expected": "exam"},
+    {"query": "PostgreSQL", "expected": "storage"},
+    {"query": "Хэзээ саадгүй код бичихээр төлөвлөсөн бэ?", "expected": "focus"},
+    {"query": "Ханын өндөрт гарах ямар спортоор хичээллэдэг вэ?", "expected": "climb"},
+    {"query": "What drink do I prefer without caffeine?", "expected": "coffee"},
+    {"query": "When will we revise the phone app sign-up flow?", "expected": "design"},
+    {"query": "Ням гарагт голын дагуу ямар спорт хийх вэ?", "expected": "bike"},
+    {"query": "Which database stores my JARVIS memories?", "expected": "storage"},
+    {"query": "Маргааш цас орох уу?", "expected": null},
+    {"query": "What is my passport number?", "expected": null},
+    {"query": "Энэ сарын цахилгааны төлбөр хэд вэ?", "expected": null}
+  ]
+}
